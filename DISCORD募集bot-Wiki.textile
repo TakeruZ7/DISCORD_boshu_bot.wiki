@@ -1,0 +1,78 @@
+*概要*
+
+このBotは、Discordサーバー内でゲームやイベントの募集管理を簡単に行うためのBotです。
+誰でも簡単に募集を作成・参加・キャンセルでき、指定したチャンネルに常に最新の募集一覧が自動で表示・更新されます。
+
+
+*主な機能*
+　･テキストコマンドで募集を作成（例：「GAME 23時から @3」など）
+　･ボタンで参加・キャンセル・追加募集・募集停止が可能
+　･募集掲示板チャンネルに自動で最新の募集一覧を表示・編集
+　･募集が満員・停止・終了したら自動でリストから削除
+
+
+*使い方*
+
+1. 募集の作成
+　テキストチャンネルで、以下のようなメッセージを送信します。
+　[タイトル　開始時間　@n(nは自分を含め募集する人数）]
+  ex) [Game 23時から　@5]
+
+　@数字で募集人数を指定できます。
+　時刻指定は「23時」「21:30」「0じ集合」など柔軟に対応しています。
+
+2. 参加・キャンセル・追加募集・募集停止
+　･募集メッセージ下のボタンで参加・キャンセル・追加募集・募集停止ができます。
+　･参加者リストはリアルタイムで更新されます。
+
+3. 募集一覧の自動表示
+　･指定した「募集掲示板」チャンネルに、現在募集中の一覧が常に1つのメッセージとして表示・更新されます。
+　･参加やキャンセル、募集停止などの操作をすると自動で一覧が更新されます。
+
+4. 手動で一覧を表示したい場合
+　･!list コマンドを送信すると、募集掲示板チャンネルに現在の募集一覧が表示されます。
+
+
+*注意事項*
+　･Botには「メッセージの送信」「編集」「閲覧」権限が必要です。
+　･Bot再起動時は一覧メッセージが新しくなります（古い一覧は自動で消えません）。
+　･複数サーバーや複数チャンネルで使う場合は、設定やコードの拡張が必要です。
+
+
+*よくある質問*
+　Q. 募集掲示板の一覧が更新されない場合は？
+　A. Botの権限やチャンネル設定を確認してください。エラーが出ていればログを参照してください。
+　Q. Botをサーバーに追加するには？
+　A. Discord Developer PortalでBotの招待URLを作成し、サーバーに追加してください。
+
+
+*開発・カスタマイズ*
+　Python（discord.py）で開発されています。
+　コードはGitHubで管理しています。Pull RequestやIssueも歓迎です。
+
+
+*ライセンス*
+MIT License
+
+Copyright (c) 2025 TakeruZ7
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ご質問・要望はGitHubリポジトリのIssue、またはサーバー管理者までご連絡ください。
